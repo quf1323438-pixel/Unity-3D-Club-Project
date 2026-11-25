@@ -1,0 +1,8 @@
+root = true
+
+# 한글이 깨지지 않도록 스크립트를 항상 UTF-8로 저장
+[*.cs]
+charset = utf-8-bom
+end_of_line = crlf
+indent_style = space
+indent_size = 4
